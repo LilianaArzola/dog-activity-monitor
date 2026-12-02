@@ -1,0 +1,1 @@
+Using Arduino Esp32 and MPU60x50 to track x-axis motion data to classify dog motion as "resting", "moving", and "running". Python will be used to analyze stored activity data to determine activity levels of dog while micro python is being used to collect activity data. 
